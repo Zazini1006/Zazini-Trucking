@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Zazini Trucking for bookings, quotes, or enquiries across South Africa.">
+  <title>Zazini Trucking | Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-area">
+      <span>ZT</span> Zazini Trucking
+    </div>
+    <nav>
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Services.html">Services</a>
+      <a href="OurFleet.html">Our Fleet</a>
+      <a href="Contact.html" class="active">Contact Us</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="mobile-nav">
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Services.html">Services</a>
+      <a href="OurFleet.html">Our Fleet</a>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Get in touch for bookings, enquiries, or a free quote. We'd love to hear from you.</p>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <div class="section">
+      <h2>Get in Touch</h2>
+      <div class="contact-layout">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>Our Details</h2>
+          <p><strong>Phone:</strong><br>071 234 5678</p>
+          <p><strong>Email:</strong><br>zazinitrucking@email.com</p>
+          <p><strong>Location:</strong><br>Johannesburg, Gauteng<br>South Africa</p>
+          <p><strong>Working Hours:</strong><br>
+            Monday – Friday: 08:00 – 17:00<br>
+            Saturday: 08:00 – 13:00<br>
+            Sunday: Closed
+          </p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h2>Send Us a Message</h2>
+
+          <!-- Success message (shown after valid submission) -->
+          <div id="formSuccess" class="form-success">
+            ✅ Thank you! Your message has been sent. We will get back to you within 1 business day.
+          </div>
+
+          <form id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Thabo Nkosi">
+              <span class="field-error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="e.g. thabo@email.com">
+              <span class="field-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 071 234 5678">
+              <span class="field-error" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Required *</label>
+              <select id="service" name="service">
+                <option value="">— Select a service —</option>
+                <option value="long-distance">Long-Distance Transport</option>
+                <option value="local">Local Delivery</option>
+                <option value="freight">Freight / Bulk Goods</option>
+                <option value="express">Express Delivery</option>
+                <option value="construction">Construction Logistics</option>
+                <option value="handling">Goods Handling</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+              <span class="field-error" id="serviceError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Describe your transport needs — cargo type, pickup location, destination, date, etc."></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-blue" style="width:100%; padding:12px; font-size:15px;">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip">
+    <h2>Need an Urgent Delivery?</h2>
+    <p>Call us directly for express bookings and same-day requests.</p>
+    <a href="tel:0712345678" class="btn btn-white">📞 Call 071 234 5678</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Zazini Trucking</h4>
+        <p>Your trusted partner in transportation and logistics across South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="About.html">About Us</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="OurFleet.html">Our Fleet</a></li>
+          <li><a href="Contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 071 234 5678</p>
+        <p>✉️ zazinitrucking@email.com</p>
+        <p>📍 Johannesburg, South Africa</p>
+        <p>🕐 Mon–Fri: 08:00–17:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Zazini Trucking. All rights reserved. | WEDE5020 Assignment
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

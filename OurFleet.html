@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Zazini Trucking fleet - heavy-duty trucks, medium trucks, and light delivery vehicles.">
+  <title>Zazini Trucking | Our Fleet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-area">
+      <span>ZT</span> Zazini Trucking
+    </div>
+    <nav>
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Services.html">Services</a>
+      <a href="OurFleet.html" class="active">Our Fleet</a>
+      <a href="Contact.html">Contact Us</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="mobile-nav">
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Services.html">Services</a>
+      <a href="OurFleet.html">Our Fleet</a>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <h1>Our Fleet</h1>
+    <p>A well-maintained fleet of vehicles built to handle any transport challenge safely and efficiently.</p>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <div class="section">
+      <h2>Our Vehicles</h2>
+      <p>
+        Zazini Trucking operates a modern fleet of vehicles designed to handle a variety of
+        transport needs safely and efficiently. Use the buttons below to filter by vehicle type.
+      </p>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Vehicles</button>
+        <button class="filter-btn" data-filter="heavy">Heavy-Duty</button>
+        <button class="filter-btn" data-filter="medium">Medium Trucks</button>
+        <button class="filter-btn" data-filter="light">Light Duty</button>
+      </div>
+
+      <!-- Fleet Gallery -->
+      <div class="fleet-gallery">
+
+        <div class="fleet-item" data-category="heavy">
+          <img src="HeavyDuty.jpg" alt="Heavy Duty Truck">
+          <div class="fleet-item-body">
+            <h3>Heavy-Duty Truck</h3>
+            <p>Built for long-haul transport of large cargo loads across all provinces of South Africa.</p>
+          </div>
+        </div>
+
+        <div class="fleet-item" data-category="medium">
+          <img src="MediumTruck.jpg" alt="Medium Truck">
+          <div class="fleet-item-body">
+            <h3>Medium Truck</h3>
+            <p>Ideal for inter-city and regional deliveries. Handles mid-sized freight with ease.</p>
+          </div>
+        </div>
+
+        <div class="fleet-item" data-category="light">
+          <img src="LightDuty.jpg" alt="Light Duty Van">
+          <div class="fleet-item-body">
+            <h3>Light Delivery Van</h3>
+            <p>Agile and efficient for urban and local deliveries. Perfect for smaller loads and tight deadlines.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Fleet Maintenance</h2>
+      <p>
+        Every vehicle in our fleet undergoes regular maintenance checks to ensure safety and
+        reliability on every journey.
+      </p>
+      <ul>
+        <li>Monthly full vehicle safety inspections — brakes, lights, tyres, and engine</li>
+        <li>Drivers complete a pre-trip safety checklist before every journey</li>
+        <li>All vehicles are roadworthy certified and comply with South African transport regulations</li>
+        <li>Strict scheduled maintenance programme to prevent breakdowns</li>
+        <li>Drivers are trained and monitored to ensure safe driving practices</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Fleet Overview</h2>
+      <p>A quick summary of our vehicles and their best use cases:</p>
+      <br>
+      <table style="width:100%; border-collapse:collapse; font-size:14px;">
+        <thead>
+          <tr style="background-color:#1F3A5F; color:white; text-align:left;">
+            <th style="padding:10px 14px;">Vehicle Type</th>
+            <th style="padding:10px 14px;">Best For</th>
+            <th style="padding:10px 14px;">Coverage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background-color:#f8f9fa; border-bottom:1px solid #dde;">
+            <td style="padding:10px 14px; font-weight:bold;">Heavy-Duty Truck</td>
+            <td style="padding:10px 14px;">Long-haul freight, bulk goods, construction materials</td>
+            <td style="padding:10px 14px;">All 9 provinces</td>
+          </tr>
+          <tr style="border-bottom:1px solid #dde;">
+            <td style="padding:10px 14px; font-weight:bold;">Medium Truck</td>
+            <td style="padding:10px 14px;">Inter-city deliveries, regional distribution</td>
+            <td style="padding:10px 14px;">Gauteng &amp; neighbouring provinces</td>
+          </tr>
+          <tr style="background-color:#f8f9fa;">
+            <td style="padding:10px 14px; font-weight:bold;">Light Delivery Van</td>
+            <td style="padding:10px 14px;">Local deliveries, express shipping, small cargo</td>
+            <td style="padding:10px 14px;">Urban &amp; local areas</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip">
+    <h2>Need a Vehicle for Your Load?</h2>
+    <p>Contact us and we'll match you with the right truck for your cargo and destination.</p>
+    <a href="Contact.html" class="btn btn-white">Book a Vehicle</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Zazini Trucking</h4>
+        <p>Your trusted partner in transportation and logistics across South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="About.html">About Us</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="OurFleet.html">Our Fleet</a></li>
+          <li><a href="Contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 071 234 5678</p>
+        <p>✉️ zazinitrucking@email.com</p>
+        <p>📍 Johannesburg, South Africa</p>
+        <p>🕐 Mon–Fri: 08:00–17:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Zazini Trucking. All rights reserved. | WEDE5020 Assignment
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
